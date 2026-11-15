@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/banner.png" alt="contemporary-group-1 banner" width="100%"></p>
+
 # What Globalization Has Done For Us
 
 A group study on globalization — how trade, investment, jobs and technology grew the
